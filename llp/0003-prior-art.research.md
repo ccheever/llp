@@ -238,6 +238,12 @@ ctags (1980s) scans source files and produces flat index files mapping symbols t
 
 **LLP lesson:** ctags' simplicity is a model for `ref-check extract`: scan files, produce a flat index, done. An "LLP Language Server" that responds to hover requests on `@ref` annotations by fetching the referenced LLP section would give IDE integration without editor-specific plugins.
 
+### 3.10 precedent (2026)
+
+A command-line tool that checks `§N` citations from code and tests to numbered decisions in a repo's Markdown. `precedent impact` compares the working tree with the commit where the branch left main, and lists every place citing a decision that changed. It is later than LLP, so it is related work, not an influence.
+
+**LLP lesson:** A git diff is enough to find suspect links (section 3.2) before a merge, with no stored hashes. It shows what to reread, not whether the code is wrong.
+
 ## 4. AI-era context management
 
 ### 4.1 RAG for code
@@ -437,6 +443,7 @@ Based on this survey, the following ideas are worth evaluating for LLP:
 - Swimm: https://swimm.io/
 - Backstage TechDocs: https://backstage.io/docs/features/techdocs/
 - rustdoc intra-doc links: https://doc.rust-lang.org/rustdoc/write-documentation/linking-to-items-by-name.html
+- precedent: https://github.com/dariye/precedent
 
 ### AI-era context management
 - Qodo (2025). "RAG for a Codebase with 10k Repos." https://www.qodo.ai/blog/rag-for-large-scale-code-repos/
